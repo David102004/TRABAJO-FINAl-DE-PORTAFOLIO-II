@@ -1,0 +1,469 @@
+# Translation of Plugins - Tilopay - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Tilopay - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-01-13 17:05:55+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Tilopay - Stable (latest release)\n"
+
+#: includes/TilopayHelper.php:535
+msgid "Docs"
+msgstr "Documentación"
+
+#: includes/TilopayConfig.php:81
+msgid "This field is where you must enter the integration API password generated through the Tilopay user portal when associating a payment method to the integration."
+msgstr "En este campo es donde deberás ingresar la contraseña de la API de integración generada a través del portal de usuarios de Tilopay al momento de asociar un método de pago a la integración."
+
+#: includes/TilopayConfig.php:74
+msgid "This field is where you must enter the integration API user generated through the Tilopay user portal when associating a payment method to the integration."
+msgstr "En este campo es donde debes ingresar el usuario API de integración generado a través del portal de usuarios de Tilopay al momento de asociar un método de pago a la integración."
+
+#: includes/TilopayConfig.php:67 includes/TilopayConfig.php:74
+#: includes/TilopayConfig.php:81
+msgid "View my API credentials."
+msgstr "Ver mis credenciales de API."
+
+#: includes/TilopayConfig.php:67
+msgid "This field is where you must enter the integration API key generated through the Tilopay user portal when associating a payment method to the integration."
+msgstr "En este campo es donde debes ingresar la clave API de integración generada a través del portal de usuarios de Tilopay al momento de asociar un método de pago a la integración."
+
+#: includes/TilopayConfig.php:54 includes/TilopayConfig.php:122
+msgid "Guide to setting up WooCommerce."
+msgstr "Guía para configurar WooCommerce."
+
+#: includes/TilopayConfig.php:129
+msgid "View logs."
+msgstr "Ver los registros"
+
+#: includes/TilopayConfig.php:129
+msgid "When debug mode is enabled, logs named tilopay will be created,"
+msgstr "Cuando el modo de depuración está habilitado, se crearán registros denominados tilopay,"
+
+#: templates/block-notices/error.php:46 templates/block-notices/notice.php:31
+#: templates/block-notices/success.php:31
+msgid "Dismiss this notice"
+msgstr "Descartar este aviso"
+
+#: templates/block-notices/error.php:31
+msgid "The following problems were found:"
+msgstr "Se encontraron los siguientes problemas:"
+
+#: includes/WCTilopay.php:1397
+msgid "Card encryption failed, trying to redirect to the form to make the payment."
+msgstr "Falló el cifrado de la tarjeta, intentando redireccionar al formulario para realizar el pago."
+
+#: includes/TilopayConfig.php:127
+msgid "Enable debugging mode"
+msgstr "Activar el modo de depuración"
+
+#: includes/WCTilopay.php:421
+msgid "Processing recurring payments requires a card token, recurrence does not have a card token."
+msgstr "El procesamiento de pagos recurrentes requiere un token de tarjeta; la recurrencia no tiene un token de tarjeta."
+
+#: includes/WCTilopay.php:1007 includes/WCTilopay.php:1013
+#: includes/WCTilopay.php:1027
+msgid "Please contact the seller because we were unable to encrypt your card details to process the payment on Tilopay or refresh the page and try again."
+msgstr "Por favor, háblale al vendedor porque no pudimos cifrar los detalles de tu tarjeta para procesar el pago en Tilopay o refresca la página e inténtalo de nuevo."
+
+#: includes/WCTilopay.php:804 includes/WCTilopay.php:982
+#: assets/blocks/frontend/blocks.js:1 src/js/frontend/index.js:305
+msgid "Subscriptions payment is not allowed in test environment."
+msgstr "No está permitido el pago de suscripciones en modo de pruebas."
+
+#: includes/TilopayHelper.php:120 includes/WCTilopay.php:554
+msgid "Authorization"
+msgstr "Autorización"
+
+#: includes/TilopayHelper.php:777
+msgid "Reverse"
+msgstr "Revertir"
+
+#: includes/TilopayHelper.php:777
+msgid "Refund"
+msgstr "Reembolso"
+
+#. translators: %s the order number.
+#: includes/TilopayHelper.php:670 includes/TilopayHelper.php:803
+msgid "Error, the refund of the order no.%s could not be made."
+msgstr "Error, no hemos podido realizar el reembolso del pedido nº %s."
+
+#. translators: %s action type.
+#: includes/TilopayHelper.php:187 includes/TilopayHelper.php:307
+#: includes/TilopayHelper.php:655 includes/TilopayHelper.php:781
+#: includes/WCTilopay.php:573 includes/WCTilopay.php:1669
+msgid "%s Tilopay id:"
+msgstr "Id de %s en Tilopay:"
+
+#: includes/TilopayHelper.php:120 includes/TilopayHelper.php:646
+#: includes/WCTilopay.php:554
+msgid "Capture"
+msgstr "Captura"
+
+#. translators: %s the order number.
+#: includes/WCTilopay.php:146 includes/WCTilopay.php:149
+#: includes/WCTilopay.php:156 includes/WCTilopay.php:1630
+msgid "Invalid order confirmation, please check and try again or contact the seller to completed you order no.%s"
+msgstr "Confirmación de pedido no válido. Por favor, comprobar e intentar nuevamente o comuníquese con el vendedor para completar su pedido n.°%s"
+
+#: includes/WCTilopay.php:1875 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-card.js:255
+msgid "Pay with another card"
+msgstr "Pagar con otra tarjeta"
+
+#: includes/WCTilopay.php:1831 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/index.js:440
+msgid "TEST MODE ENABLED. In test mode, you can use the card numbers listed in"
+msgstr "Modo de prueba activado. En este modo, puedes utilizar los números de tarjeta que figuran en"
+
+#: includes/WCTilopay.php:975 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/index.js:269
+msgid "You cannot pay subscriptions with SINPE Movíl, please pay with a credit or debit card"
+msgstr "No puedes pagar suscripciones con SINPE móvil, por favor pague con una tarjeta de crédito o débito"
+
+#: includes/WCTilopay.php:1000 includes/WCTilopay.php:1020
+#: includes/WCTilopay.php:1034 includes/WCTilopay.php:1877
+#: assets/blocks/frontend/blocks.js:1 src/js/frontend/index.js:299
+msgid "Check credit or debit card details"
+msgstr "Comprobar los detalles de la tarjeta de crédito o débito"
+
+#: includes/WCTilopay.php:884 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-sinpe-movil.js:43
+msgid "Waiting payment"
+msgstr "Esperando el pago"
+
+#: includes/WCTilopay.php:881 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-sinpe-movil.js:40
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: includes/WCTilopay.php:877 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-sinpe-movil.js:32
+msgid "Specify in the description:"
+msgstr "Especificar en la descripción:"
+
+#: includes/WCTilopay.php:876 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-sinpe-movil.js:31
+msgid "Exact amount:"
+msgstr "Importe exacto:"
+
+#: includes/WCTilopay.php:875 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-sinpe-movil.js:30
+msgid "Telephone:"
+msgstr "Teléfono:"
+
+#: includes/WCTilopay.php:874 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-sinpe-movil.js:29
+msgid "To make the payment with SINPE Móvil, you must make sure to make the payment in the following way:"
+msgstr "Al realizar el pago con SINPE móvil, asegúrese de realizar el pago de la siguiente manera:"
+
+#: includes/WCTilopay.php:873 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-sinpe-movil.js:28
+msgid "Pay with SINPE Móvil"
+msgstr "Pagar con SINPE móvil"
+
+#: includes/WCTilopay.php:853 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-card.js:336
+msgid "Save card"
+msgstr "Guardar tarjeta"
+
+#: includes/WCTilopay.php:846
+msgid "Card code ( CVC )"
+msgstr "Código de la tarjeta (CVC)"
+
+#: includes/WCTilopay.php:842 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-card.js:305
+msgid "Expiry date"
+msgstr "Fecha de caducidad"
+
+#: includes/WCTilopay.php:838 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-card.js:284
+msgid "Card number"
+msgstr "Número de tarjeta"
+
+#: includes/WCTilopay.php:834 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/index.js:518
+msgid "The payment instructions with SINPE Móvil will be shown on the next screen."
+msgstr "Las instrucciones de pago con SINPE móvil se mostrarán en la siguiente pantalla."
+
+#: includes/WCTilopay.php:819 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-card.js:248
+msgid "Select card"
+msgstr "Seleccionar tarjeta"
+
+#: includes/WCTilopay.php:817 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-card.js:240
+msgid "Saved cards"
+msgstr "Tarjetas guardadas"
+
+#: includes/WCTilopay.php:813 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-method.js:100
+msgid "Select payment method"
+msgstr "Seleccionar el método de pago"
+
+#: includes/WCTilopay.php:811 assets/blocks/frontend/blocks.js:1
+#: src/js/frontend/payment-method.js:90
+msgid "Payment methods"
+msgstr "Métodos de pago"
+
+#. translators: %s message get from Tilopay call api.
+#: includes/WCTilopay.php:581
+msgid "Payment processing failed. Please retry, Tilopay responded with error: %s"
+msgstr "El procesamiento del pago ha fallado. Por favor, vuelva a intentarlo, Tilopay respondió con el error: %s"
+
+#. translators: %1$s the message from tilopay, %2$s the order number.
+#: includes/TilopayHelper.php:338
+msgid "%1$s, contact the seller to complete your order no.%2$s. If you try to pay again, your payment will be rejected."
+msgstr "%1$s, contacta al vendedor para completar tu pedido nº%2$s. Si intenta pagar nuevamente, su pago será rechazado."
+
+#: includes/TilopayHelper.php:134
+msgid "¡Process canceled by user!"
+msgstr "¡Proceso cancelado por el usuario!"
+
+#: includes/TilopayConfig.php:122
+msgid "Select if you want to redirect the user to process the payment or use native checkout payment"
+msgstr "Seleccionar si desea redirigir al usuario para procesar el pago o usar el formulario de pago nativo"
+
+#: includes/TilopayConfig.php:121
+msgid "Native checkout payment form"
+msgstr "Formulario de pago nativo"
+
+#: includes/TilopayConfig.php:119
+msgid "Embedded native payment or through redirect"
+msgstr "Pago nativo incrustado o mediante redirección"
+
+#: includes/WCTilopay.php:1690
+msgid "Payment is pending."
+msgstr "El pago está pendiente."
+
+#: includes/WCTilopay.php:1672
+msgid "Payment was successfully"
+msgstr "El pago se realizó correctamente"
+
+#: includes/TilopayHelper.php:833
+msgid "Remove"
+msgstr "Quitar"
+
+#: includes/TilopayHelper.php:832
+msgid "Selected"
+msgstr "Seleccionado"
+
+#: includes/TilopayHelper.php:831
+msgid "Select"
+msgstr "Selecciona"
+
+#: includes/TilopayHelper.php:830
+msgid "Search"
+msgstr "Buscar"
+
+#: includes/TilopayHelper.php:829
+msgid "Select all"
+msgstr "Seleccionar todos"
+
+#: includes/TilopayConfig.php:101
+msgid "Select which logos to show, you can show all of them or select which ones you prefer."
+msgstr "Selecciona qué logotipos mostrar, puedes mostrar todos o seleccionar los que prefieras."
+
+#: includes/TilopayConfig.php:100
+msgid "Set up logos"
+msgstr "Configurar logotipos"
+
+#: includes/TilopayConfig.php:56 includes/WCTilopay.php:642
+#: includes/WCTilopay.php:644 includes/WCTilopay.php:677
+#: includes/WCTilopay.php:680
+msgid "Pay with"
+msgstr "Pagar con"
+
+#: includes/WCTilopay.php:432 includes/WCTilopay.php:514
+#: includes/WCTilopay.php:1456 includes/WCTilopay.php:1832
+#: includes/WCTilopay.php:1945 includes/WCTilopay.php:2062
+#: assets/blocks/frontend/blocks.js:1 src/js/frontend/index.js:204
+#: src/js/frontend/index.js:452 src/js/frontend/payment-method.js:110
+msgid "There seems to be an issue with this website's integration with Tilopay, please inform the seller to complete your purchase."
+msgstr "Parece haber un problema con la integración de este sitio web con Tilopay, por favor informe al vendedor para completar su compra."
+
+#: includes/TilopayHelper.php:86
+msgid "Unknown"
+msgstr "Desconocido"
+
+#. Plugin URI of the plugin
+#: tilopay.php
+msgid "https://wordpress.org/plugins/tilopay/"
+msgstr "https://wordpress.org/plugins/tilopay/"
+
+#: includes/TilopayHelper.php:845
+msgid "Excellent, the capture mode was changed to authorization and partial capture."
+msgstr "Excelente, se cambió el modo de captura a autorización y captura parcial."
+
+#: includes/TilopayHelper.php:844
+msgid "Excellent, the capture mode was not changed."
+msgstr "Excelente, no se cambió el modo de captura."
+
+#: includes/TilopayHelper.php:843
+msgid "Yes, i understand"
+msgstr "Sí, lo comprendo"
+
+#: includes/TilopayHelper.php:842
+msgid "No, cancel"
+msgstr "No, cancelar"
+
+#: includes/TilopayHelper.php:841
+msgid "Once you receiving an order in your store with the authorization and partial capture mode, Tilopay only authorizes the transactions and the order remains in the Pending Payment status. To capture the amount and complete the transaction, an administrator can review and change the order if necessary, then change the order status to Processing. In case of not making the change of status to Processing, the transaction will be automatically canceled after 7 days. Are you sure you want to continue?"
+msgstr "Una vez que recibe un pedido en su tienda con el modo de autorización y captura parcial, Tilopay solo autoriza la transacción y el pedido permanece en estado de pago pendiente. Para capturar el monto y completar la transacción, un administrador puede revisar y cambiar el pedido si es necesario, luego cambiar el estado del pedido a procesando. En caso de no realizar el cambio de estado a procesando, la transacción quedará automáticamente cancelada luego de los 7 días. ¿Estás seguro/a de que quieres continuar?"
+
+#: includes/TilopayHelper.php:840
+msgid "Are you sure to switch to authorization and partial capture mode?"
+msgstr "¿Estás seguro de cambiar al modo de autorización y captura parcial?"
+
+#: includes/TilopayHelper.php:839
+msgid "Use TILOPAY icon"
+msgstr "Usar icono TILOPAY"
+
+#: includes/TilopayHelper.php:838
+msgid "Remove icon"
+msgstr "Quitar icono"
+
+#: includes/TilopayHelper.php:656 includes/TilopayHelper.php:783
+msgid "Result:"
+msgstr "Resultado:"
+
+#: includes/TilopayHelper.php:667 includes/TilopayHelper.php:799
+#: includes/WCTilopay.php:502
+msgid "Connection error with TILOPAY, contact sac@tilopay.com."
+msgstr "Error de conexión con TILOPAY, contactar con sac@tilopay.com."
+
+#: includes/WCTilopay.php:355
+msgid "Error: The subscription does not have an associated card."
+msgstr "Error : La suscripción no tiene tarjeta asociada."
+
+#: includes/TilopayHelper.php:325 includes/WCTilopay.php:1628
+#: includes/WCTilopay.php:1702 includes/WCTilopay.php:1712
+#: includes/WCTilopay.php:1719 includes/WCTilopay.php:1724
+msgid "Order with failed payment"
+msgstr "Pedido con pago fallido"
+
+#. translators: %s the order number.
+#: includes/TilopayHelper.php:185 includes/TilopayHelper.php:267
+#: includes/TilopayHelper.php:305 includes/TilopayHelper.php:329
+#: includes/WCTilopay.php:146 includes/WCTilopay.php:571
+#: includes/WCTilopay.php:1628 includes/WCTilopay.php:1672
+#: includes/WCTilopay.php:1690 includes/WCTilopay.php:1719
+msgid "Description:"
+msgstr "Descripción:"
+
+#: includes/TilopayHelper.php:184 includes/TilopayHelper.php:304
+#: includes/TilopayHelper.php:327 includes/TilopayHelper.php:782
+#: includes/WCTilopay.php:570 includes/WCTilopay.php:1671
+#: includes/WCTilopay.php:1685 includes/WCTilopay.php:1703
+msgid "Code:"
+msgstr "Código:"
+
+#: includes/TilopayHelper.php:183 includes/WCTilopay.php:569
+#: includes/WCTilopay.php:1670
+msgid "Authorization:"
+msgstr "Autorización:"
+
+#: includes/WCTilopay.php:55
+msgid "TILOPAY."
+msgstr "TILOPAY."
+
+#: includes/WCTilopay.php:54
+msgid "TILOPAY"
+msgstr "TILOPAY"
+
+#: includes/TilopayHelper.php:459 includes/TilopayHelper.php:460
+#: includes/TilopayHelper.php:538
+msgid "Settings"
+msgstr "Ajustes"
+
+#: includes/TilopayHelper.php:521
+msgid "Every 3 minutes"
+msgstr "Cada 3 minutos"
+
+#: includes/TilopayHelper.php:508
+msgid "Order canceled when closing the payment method"
+msgstr "Pedido cancelado al cerrar la ventana de pago"
+
+#: includes/TilopayConfig.php:121
+msgid "Redirect to payment form"
+msgstr "Redirigir al formulario de pago"
+
+#: includes/TilopayConfig.php:96
+msgid "Select the order payment status"
+msgstr "Seleccionar el estado del pago del pedido"
+
+#: includes/TilopayConfig.php:95
+msgid "Completed"
+msgstr "Completado"
+
+#: includes/TilopayConfig.php:95
+msgid "Processing"
+msgstr "Procesando"
+
+#: includes/TilopayConfig.php:93
+msgid "Order Status"
+msgstr "Estado del pedido"
+
+#: includes/TilopayConfig.php:89
+msgid "Select no, if you require authorization without capture, the orders will be in Pending payment status. To capture, the order status must be changed to Processing. Maximum date to capture: 7 days after authorized, after 7 days the collection is automatically canceled"
+msgstr "Seleccionar no, si requiere autorización sin captura, los pedidos quedarán en estado pendiente de pago.  Para capturar, se debe cambiar el estado del pedido a procesando. Fecha máxima para capturar: 7 días después de la autorización, posterior a los 7 días, el cobro será anulado automáticamente"
+
+#: includes/TilopayConfig.php:88
+msgid "Yes, capture"
+msgstr "Sí, capturar"
+
+#: includes/TilopayConfig.php:88
+msgid "Do not capture"
+msgstr "No capturar"
+
+#: includes/TilopayConfig.php:86
+msgid "Immediate capture"
+msgstr "Captura instantánea"
+
+#: includes/TilopayConfig.php:79 includes/TilopayConfig.php:82
+msgid "API password"
+msgstr "Contraseña de API"
+
+#: includes/TilopayConfig.php:72 includes/TilopayConfig.php:75
+msgid "API user"
+msgstr "Usuario del API"
+
+#: includes/TilopayConfig.php:65 includes/TilopayConfig.php:68
+msgid "Integration key"
+msgstr "Key de la integración"
+
+#: includes/TilopayConfig.php:54
+msgid "Title to be displayed in the payment methods"
+msgstr "Título que se mostrará en los métodos de pagos"
+
+#: includes/TilopayConfig.php:52
+msgid "Title"
+msgstr "Título"
+
+#: includes/TilopayConfig.php:46
+msgid "Enable TILOPAY"
+msgstr "Activar TILOPAY"
+
+#: includes/TilopayConfig.php:45 includes/TilopayConfig.php:126
+msgid "Enable/Disable"
+msgstr "Activar / desactivar"
+
+#. Description of the plugin
+#: tilopay.php
+msgid "Accept credit and debit cards on your WooCommerce Store"
+msgstr "Acepta tarjetas de crédito y débito en tu tienda WooCommerce"
+
+#. Author URI of the plugin
+#: tilopay.php
+msgid "https://tilopay.com"
+msgstr "https://tilopay.com"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: tilopay.php assets/blocks/frontend/blocks.js:1 src/js/frontend/index.js:24
+msgid "Tilopay"
+msgstr "Tilopay"
