@@ -1,0 +1,13 @@
+2025-12-11T22:29:05+00:00 DEBUG #7377 - [New Request] GET /portafolio/wordpress/wp-admin/update-core.php
+2025-12-11T22:29:05+00:00 INFO #7377 - No customers for payment tokens migration.
+2025-12-11T22:45:25+00:00 DEBUG #9293 - [New Request] GET /portafolio/wordpress/wp-admin/admin.php
+2025-12-11T22:45:25+00:00 DEBUG #9293 - GET https://api.woocommerce.com/integrations/ppc/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-12-11T22:45:25+00:00 WARNING #9293 - [Error] Not Found CONTEXT: {"args":{"method":"GET","headers":{"Authorization":"Bearer token","Content-Type":"application/json"}},"response":{"headers":{},"body":"{"statusCode":404,"error":"Not Found","message":"Not Found"}","response":{"code":404,"message":"Not Found"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}

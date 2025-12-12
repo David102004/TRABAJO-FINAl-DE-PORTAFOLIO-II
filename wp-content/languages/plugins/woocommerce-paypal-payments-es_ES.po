@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WooCommerce PayPal Payments - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-12-08 17:29:10+0000\n"
+"PO-Revision-Date: 2025-12-10 22:29:14+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,26 @@ msgstr ""
 "X-Generator: GlotPress/4.0.3\n"
 "Language: es\n"
 "Project-Id-Version: Plugins - WooCommerce PayPal Payments - Stable (latest release)\n"
+
+#: modules/ppcp-fraud-protection/src/Recaptcha/RecaptchaIntegration.php:32
+msgid "All reCAPTCHA keys (v3 and v2) must be configured to enable this feature."
+msgstr "Todas las claves reCAPTCHA (v3 y v2) deben estar configuradas para activar esta característica."
+
+#: modules/ppcp-fraud-protection/extensions.php:20
+msgid "Activate Now"
+msgstr "Activar ahora"
+
+#: modules/ppcp-fraud-protection/extensions.php:20
+#: modules/ppcp-fraud-protection/services.php:25
+#: modules/ppcp-settings/src/Data/Definition/TodosDefinition.php:57
+msgid "PayPal detected increased suspicious card activity in market. Please enable fraud protection in your PayPal Payment settings by enabling CAPTCHA for PayPal Payments."
+msgstr "PayPal ha detectado un aumento de la actividad sospechosa de tarjetas en el mercado. Activa la protección contra fraudes en tus ajustes de pagos con PayPal activando CAPTCHA para los pagos con PayPal."
+
+#: modules/ppcp-fraud-protection/extensions.php:20
+#: modules/ppcp-fraud-protection/services.php:25
+#: modules/ppcp-settings/src/Data/Definition/TodosDefinition.php:57
+msgid "Activate PayPal fraud management"
+msgstr "Activar la gestión del fraude de PayPal"
 
 #: modules/ppcp-wc-gateway/services.php:963
 msgid "Business loans from $1k to $230k for first-time borrowers. Looking to fuel your business growth? With a PayPal Working Capital loan, approved loans are funded in minutes and repaid as a share of your sales. Minimum payment required every 90 days. The lender for PayPal Working Capital is WebBank."
@@ -89,29 +109,29 @@ msgstr "El pago se canceló durante el proceso de pago de Pay with Crypto."
 msgid "Pay with Crypto payment was cancelled or failed."
 msgstr "El pago con «Pay with Crypto» fue cancelado o falló."
 
-#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:191
+#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:206
 msgid "No reCAPTCHA data"
 msgstr "Sin datos de reCAPTCHA"
 
-#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:182
+#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:185
 msgid "reCAPTCHA Status"
 msgstr "Estado de reCAPTCHA"
 
-#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:92
-#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:118
-#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:156
+#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:93
+#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:119
+#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:157
 msgid "CAPTCHA verification failed. Please try again."
 msgstr "La verificación de CAPTCHA falló.  Inténtalo de nuevo."
 
-#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:87
-#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:113
-#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:148
+#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:88
+#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:114
+#: modules/ppcp-fraud-protection/src/Recaptcha/Recaptcha.php:149
 msgid "Please complete the CAPTCHA verification."
 msgstr "Completa la verificación de CAPTCHA."
 
 #: modules/ppcp-wc-gateway/services.php:963
-msgid "📢 Important: New PayPal Payments settings UI becoming default in October!"
-msgstr "📢 Importante: ¡La nueva interfaz de configuración de los pagos de PayPal será la predeterminada en octubre!"
+msgid "📢 Important: New PayPal Payments settings UI becoming default in January!"
+msgstr "📢 Importante: ¡La nueva interfaz de configuración de los pagos de PayPal será la predeterminada en enero!"
 
 #: modules/ppcp-wc-gateway/services.php:963
 msgid "PayPal Working Capital"
@@ -119,8 +139,8 @@ msgstr "PayPal Working Capital"
 
 #. translators: %1$s is the URL for the startup guide.
 #: modules/ppcp-wc-gateway/services.php:960
-msgid "We've redesigned the settings for better performance and usability. Starting late October, this improved design will be the default for all WooCommerce installations to enjoy faster navigation, cleaner organization, and improved performance. Check out the <a href=\"%1$s\" target=\"_blank\">Startup Guide</a>, then click <a href=\"#\" name=\"settings-switch-ui\"><strong>Switch to New Settings</strong></a> to activate it."
-msgstr "Hemos rediseñado los ajustes para mejorar el rendimiento y la usabilidad. A partir de finales de octubre, este diseño mejorado será el por defecto para que todas las instalaciones de WooCommerce disfruten de una navegación más rápida, una organización más limpia y un rendimiento mejorado. Comprueba la <a href=\"%1$s\" target=\"_blank\">guía de inicio</a> y, a continuación, haz clic en <a href=\"#\" name=\"settings-switch-ui\"><strong>Cambiar a los nuevos ajustes</strong></a> para activarla."
+msgid "We've redesigned the settings for better performance and usability. Starting late January, this improved design will be the default for all WooCommerce installations to enjoy faster navigation, cleaner organization, and improved performance. Check out the <a href=\"%1$s\" target=\"_blank\">Startup Guide</a>, then click <a href=\"#\" name=\"settings-switch-ui\"><strong>Switch to New Settings</strong></a> to activate it."
+msgstr "Hemos rediseñado los ajustes para mejorar el rendimiento y la usabilidad. A partir de finales de enero, este diseño mejorado será el por defecto para que todas las instalaciones de WooCommerce disfruten de una navegación más rápida, una organización más limpia y un rendimiento mejorado. Comprueba la <a href=\"%1$s\" target=\"_blank\">guía de inicio</a> y, a continuación, haz clic en <a href=\"#\" name=\"settings-switch-ui\"><strong>Cambiar a los nuevos ajustes</strong></a> para activarla."
 
 #: modules/ppcp-status-report/src/StatusReportModule.php:79
 msgid "Whether the plugin is in Branded only mode or not."
@@ -132,8 +152,8 @@ msgstr "Solo de marca"
 
 #. translators: %1$s is the URL for the startup guide.
 #: modules/ppcp-settings/src/SettingsModule.php:119
-msgid "<strong>📢 Important: New PayPal Payments settings UI becoming default in October!</strong><br>We've redesigned the settings for better performance and usability. Starting late October, this improved design will be the default for all WooCommerce installations to enjoy faster navigation, cleaner organization, and improved performance. Check out the <a href=\"%1$s\" target=\"_blank\">Startup Guide</a>, then click <a href=\"#\" class=\"settings-switch-ui\" role=\"button\" aria-describedby=\"switch-ui-desc\"><strong>Switch to New Settings</strong></a> to activate it."
-msgstr "<strong>📢 Importante: ¡La nueva interfaz de ajustes de pagos de PayPal será la predeterminada en octubre!</strong><br>Hemos rediseñado los ajustes para mejorar el rendimiento y la usabilidad. A partir de finales de octubre, este diseño mejorado será el por defecto para que todas las instalaciones de WooCommerce disfruten de una navegación más rápida, una organización más limpia y un rendimiento mejorado. Comprueba la <a href=\"%1$s\" target=\"_blank\">guía de inicio</a> y, a continuación, haz clic en <a href=\"#\" class=\"settings-switch-ui\" role=\"button\" aria-describedby=\"switch-ui-desc\"><strong>Cambiar a los nuevos ajustes</strong></a> para activarla."
+msgid "<strong>📢 Important: New PayPal Payments settings UI becoming default in January!</strong><br>We've redesigned the settings for better performance and usability. Starting late January, this improved design will be the default for all WooCommerce installations to enjoy faster navigation, cleaner organization, and improved performance. Check out the <a href=\"%1$s\" target=\"_blank\">Startup Guide</a>, then click <a href=\"#\" class=\"settings-switch-ui\" role=\"button\" aria-describedby=\"switch-ui-desc\"><strong>Switch to New Settings</strong></a> to activate it."
+msgstr "<strong>📢 Importante: ¡La nueva interfaz de ajustes de pagos de PayPal será la predeterminada en enero!</strong><br>Hemos rediseñado los ajustes para mejorar el rendimiento y la usabilidad. A partir de finales de octubre, este diseño mejorado será el por defecto para que todas las instalaciones de WooCommerce disfruten de una navegación más rápida, una organización más limpia y un rendimiento mejorado. Comprueba la <a href=\"%1$s\" target=\"_blank\">guía de inicio</a> y, a continuación, haz clic en <a href=\"#\" class=\"settings-switch-ui\" role=\"button\" aria-describedby=\"switch-ui-desc\"><strong>Cambiar a los nuevos ajustes</strong></a> para activarla."
 
 #: modules/ppcp-settings/src/SettingsModule.php:106
 #: modules/ppcp-wc-gateway/services.php:963
